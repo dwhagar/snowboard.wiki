@@ -12,7 +12,8 @@ As for how that came to be? `DivineLightning`, an `eggdrop` answered Cyclops's q
 For full context:
 
 ```
-[03:01:30PM] <@Litomo> also, I just resurrected an old piece of code of Kaiya's and I'm still amazed that it works at all.
+[03:01:30PM] <@Litomo> also, I just resurrected an old piece of code of Kaiya's and
+I'm still amazed that it works at all.
 [03:03:42PM] <Cyclops> oh?  what does the code do?
 [03:04:22PM] <@Litomo> It's basically a bot for IRC.
 [03:16:24PM] <Cyclops> oh nice Litomo
