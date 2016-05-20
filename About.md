@@ -28,8 +28,8 @@ I'm still amazed that it works at all.
 going that you can really play with
 [03:30:33PM] <Cyclops> and add serious features to
 [03:31:14PM] <@Litomo> Yup.
-[03:36:40PM] <Cyclops> well if you wanted to join me on doing a python version, I'd put it up on github
-and we could both work on it
+[03:36:40PM] <Cyclops> well if you wanted to join me on doing a python version, I'd put
+it up on github and we could both work on it
 [03:36:44PM] <Cyclops> but I don't know PHP
 [03:36:51PM] <Cyclops> suppose I could do one in C++
 [03:36:56PM] <Cyclops> I know C++
@@ -42,15 +42,19 @@ and we could both work on it
 [03:42:43PM] <@Litomo> But I'd imagine the performance gains would be le crazy.
 [03:43:04PM] <@Litomo> I think Python'd be better, imo.
 [03:43:14PM] <@Litomo> Mostly because it's very portable. Granted, so's C++.
-[03:43:56PM] <Cyclops> well, python allows for it to be on any platform without additional compilation
-[03:44:05PM] <Cyclops> you willing to learn python though - cuz I know I can't do this shit on my own
+[03:43:56PM] <Cyclops> well, python allows for it to be on any platform without
+additional compilation
+[03:44:05PM] <Cyclops> you willing to learn python though - cuz I know I can't
+do this shit on my own
 [03:45:00PM] <@Litomo> Yes.
 [03:45:09PM] <Cyclops> alright, I'll get it started
-[03:45:10PM] <@Litomo> I'm willing to learn Python, and besides, I have a Pi to develop on.
+[03:45:10PM] <@Litomo> I'm willing to learn Python, and besides, I have
+a Pi to develop on.
 [03:45:12PM] <@Litomo> So... :P
 [03:45:14PM] <Cyclops> I'll zap you a github link
 [03:45:26PM] <Cyclops> what should we call this bot?
-[03:45:28PM] <@Litomo> KeiroD is my github acount, if you want to authorize me as a collaborator
+[03:45:28PM] <@Litomo> KeiroD is my github acount, if you want to authorize me
+as a collaborator
 [03:45:31PM] <@DivineLightning> A snowboard.
 [03:45:32PM] <@Litomo> ...
 [03:45:33PM] <@Litomo> ...
