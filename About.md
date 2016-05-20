@@ -5,7 +5,7 @@ Snowboard is a modern, free, open source IRC bot software written primarily in P
 
 ## What's the story?
 
-@KeiroD known as Litomo at the time of conversation, had initially started the topic of an IRC bot in one of the channels on `SorceryNet` because he had revived his own IRC bot that was originally written in `PHP`. Cyclops, as @dwhagar is known on that network, commented that he was willing to create one in Python. Keiro agreed to work with Cyclops in creating what is now known as Snowboard.
+[KeiroD](https://github.com/KeiroD) known as Litomo at the time of conversation, had initially started the topic of an IRC bot in one of the channels on `SorceryNet` because he had revived his own IRC bot that was originally written in `PHP`. Cyclops, as [dwhagar](https://github.com/dwhagar) is known on that network, commented that he was willing to create one in Python. Keiro agreed to work with Cyclops in creating what is now known as Snowboard.
 
 As for how that came to be? `DivineLightning`, an `eggdrop` answered Cyclops's question with "A snowboard".
 
