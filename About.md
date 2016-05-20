@@ -24,10 +24,12 @@ I'm still amazed that it works at all.
 [03:27:19PM] <@Litomo> I know someone else who's also written their bot in PHP.
 [03:28:05PM] <@Litomo> Theirs is pretty awesome.
 [03:28:08PM] <@Litomo> Mine's considerably basic.
-[03:30:28PM] <Cyclops> yeah it takes a while to get a good base of code going that you can really play with
+[03:30:28PM] <Cyclops> yeah it takes a while to get a good base of code
+going that you can really play with
 [03:30:33PM] <Cyclops> and add serious features to
 [03:31:14PM] <@Litomo> Yup.
-[03:36:40PM] <Cyclops> well if you wanted to join me on doing a python version, I'd put it up on github and we could both work on it
+[03:36:40PM] <Cyclops> well if you wanted to join me on doing a python version, I'd put it up on github
+and we could both work on it
 [03:36:44PM] <Cyclops> but I don't know PHP
 [03:36:51PM] <Cyclops> suppose I could do one in C++
 [03:36:56PM] <Cyclops> I know C++
