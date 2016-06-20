@@ -7,7 +7,7 @@ Snowboard uses several Class objects to store data, manage connections, etc...  
     * Config Class (stores all configuration data)
     * Network Class (stores all data and functions that deal directly with the Network)
         * Connection Class (handles the actual network connection)
-            * Server Class (stores information about a server)
+            * [Server Class] (stores information about a server)
         * Channel Class (stores and manages data for each channel)
         * Nick Class (stores and manages data for each nick)
         * Users Class (stores and manages the user database)
