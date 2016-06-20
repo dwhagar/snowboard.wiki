@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/dwhagar/snowboard/master/images/project-snowboard.png|thumb]] Welcome to Snowboard!
+[[https://raw.githubusercontent.com/dwhagar/snowboard/master/images/project-snowboard.png|align=left|float|width=500px]] Welcome to Snowboard!
 
 This wiki is the main source of documentation for **Developers**, **Admins**, and **Users** of Project Snowboard Software.  If this is your first time hearing about Snowboard, we recommend starting with the [Snowboard website][website] or [About Snowboard](About-Home).
 
