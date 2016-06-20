@@ -4,7 +4,10 @@ The network configuration file stores all the settings for a particular network 
 
 ## Identity Section 
 
-Defined by **[Identity]** header on a section.
+Defined by **[Identity]** header on a section and configures the bot's identity on the IRC network.
+
+    botnick = Snowboard
+__Defaults to Snowboard__
 
 ## Network Section
 
