@@ -10,7 +10,7 @@ When Snowboard boots up.  It will parse command lines and create a [Config Objec
 
 Once arguments are passed and the configuration is loaded properly it will create a [Network Object](Network Class) and pass into that the instance of the Config object created earlier.  This will then tell the Network Object everything it needs to know to connect to the server.
 
-All parts of the Network Object are called externally and controlled from the [Main Object](Main Class) which contains the event loop to check for new server messages, toss those messages around, and call the timer functions.
+All parts of the Network Object are called externally and controlled from the [Main Library](Main Library) which contains the event loop to check for new server messages, toss those messages around, and call the timer functions.
 
 ### Authentication with the IRC Server
 Authentication is both simple and tricky on IRC.
