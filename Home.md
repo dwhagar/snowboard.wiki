@@ -1,4 +1,4 @@
-[[https://raw.githubusercontent.com/dwhagar/snowboard/master/images/project-snowboard.png|align=center|width=300px]] 
+[[https://raw.githubusercontent.com/dwhagar/snowboard/master/images/project-snowboard.png|align=center|width=200px]] 
 
 Welcome to Snowboard!
 
