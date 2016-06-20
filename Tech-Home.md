@@ -1,6 +1,6 @@
 # Technical Documentation
 Documentation on how **Snowboard** works internally.
 
-* [Configuration File](config-file)
-* [Class Documentation](class-docs)
-* [Command Line Options](cmd-line)
+* [Configuration File](Config File)
+* [Python Class Documentation](Class Docs)
+* [Command Line Options](Command Line)
