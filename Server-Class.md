@@ -4,9 +4,9 @@ Stores all the information needed to connect to a single IRC server.
 ## Constructor
     server.Server(host, port, ssl)
 Accepts 3 inputs: 
-* host : Server IP / Hostname (string)
-* port : Connection Port (numeric)
-* ssl : Whether the server should be connected to using SSL or not (boolean)
+* host : Server IP / Hostname (_string_)
+* port : Connection Port (_int_)
+* ssl : Whether the server should be connected to using SSL or not (_bool_)
 
 ## Data Members
     server.Server.host
