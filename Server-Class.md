@@ -9,7 +9,17 @@ Accepts 3 inputs:
 * ssl : Whether the server should be connected to using SSL or not (boolean)
 
 ## Data Members
-Same as described in the constructor.
+    server.Server.host
+
+Stores a _str_, the name or IP address of the server to be connected to.
+
+    server.Server.port
+
+Stores an _int_, the numeric port of the server to be connected.
+
+    server.Server.ssl
+
+Stores a _bool_, whether or not to use SSL in the connection.
 
 ## Class Methods
 None
