@@ -4,7 +4,7 @@ Snowboard uses several Class objects to store data, manage connections, etc...  
 * Snowboard Class
  * Debug Class (this Library is used by almost every object throughout Snowboard)
  * Main Library
-  * Config Class
-  * Network Class
-  * Scripts Class
-  * ircMessage Class
+   * Config Class
+   * Network Class
+   * Scripts Class
+   * ircMessage Class
