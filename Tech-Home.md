@@ -4,6 +4,7 @@ Documentation on how **Snowboard** works internally.
 * [Configuration File](Config File)
 * [Python Class Documentation](Class Docs)
 * [Command Line Options](Command Line)
+* [CTCP Queries & Replies](CTCP Queries and Replies)
 
 ## Boot Process
 When Snowboard boots up.  It will parse command lines and create a [Config Object](Config Class) and load the configuration file specified with the -c / --config command line option.
