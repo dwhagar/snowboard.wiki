@@ -6,32 +6,43 @@ The easy question to ask is, why...  Since clients can already talk to each othe
 More information can be found [here](http://www.irchelp.org/irchelp/rfc/ctcpspec.html) which goes into a lot more detail than I'm personally willing to.  That document does give the impression that CTCP could be used for clients to attach requests for extended information within a normal IRC message.  I can't say for sure if I've ever seen that happen, if it has happened when I've been on IRC it did so completely behind the scenes.
 
 ## What is CTCP used for?
+
 The two most common things CTCP is used for are client-to-client _pings_ and _actions_.
 
 You know when you type:
+
     /me does some crazy shit!
 And the other side sees:
+
     * Bob does some crazy shit!
 
 That is a CTCP ACTION command.
 
 A CTCP PING is just as useful and a lot more obvious.  On most IRC clients, you send a ping just by typing it as its own command.
+
     /ping Someone
+
 But what is actually happening is you're sending a specially encoded message to someone, their client then sends you a response that will come back to you something like this:
+
     -Someone CTCP- PING (0.28587 sec)
     [PING reply] Someone 0 seconds
+
 Or some other similar scheme of displaying it.
 
 As one can tell, CTCP can be quite important.
 
 ## How to do CTCP with Snowboard
+
 CTCP is a complicated protocol in some ways, and simple in others.
 
 Basically the idea is that a CTCP message is sent either via a PRIVMSG or NOTICE command but differs in the fact that its data is tagged with ASCII character code 1 (01 or 001 if you prefer) in terms of Python this is represented by "\x01".  Normally a CTCP query is sent using a PRIVMSG command to the server, the data of that command (i.e. the message) is tagged with \x01 on either side, so you end up with a kind of strange message:
 
 You send:
+
     PRIVMSG Someone :\x01SOMETHING\x01
+
 The other side receives:
+
     :You!you@yourhost.com PRIVMSG Someone :\x01SOMETHING\x01
 
 Additionally a _query_ will use a PRIVMSG command to send the message where as a _reply_ will send its reply using a NOTICE message.
@@ -48,14 +59,20 @@ Snowboard converts queries and replies so that they show the following as their 
 * CLIENTINFO / CLIENTREPLY
 
 This way a person wanting to send a CTCP query or CTCP reply need not worry about encoding it or how to send it, they just tell Snowboard to send the command:
+
     ACTION Someone :does something
+
 Snowboard will then process it, and turn it into:
+
     PRIVMSG Someone :\x01does something\x01
 
 Or if someone wants to send a ping or a ping reply:
+
     PING Someone :1234567890.1234567
     PINGREPLY Someone :1234567890.1234567
+
 Snowboard will translate these into:
+
     PRIVMSG Someone :\x01PING 1234567890.1234567\x01
     NOTICE Someone :\x01PING 1234567890.1234567\x01
 
