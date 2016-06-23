@@ -9,6 +9,7 @@ Causes the bot to tell everyone who it is.
 
 ## Private Message Commands
 
+
     quit
 
 Quits from IRC.
