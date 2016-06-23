@@ -29,11 +29,13 @@ Adds a user to the global user database.  If a user with that name already exist
 * level : The numeric user level for the new user.
 * flags : Optional, in the format of _approved:denied_, _approved_, or _:denied_ it adds a list of flags for the bot to control access with.   
 
+
     deluser user
 
 Deletes a user from the global database by user name.
 
 * user : Username of the person to be deleted.
+
 
     listusers [#Channel]
 
