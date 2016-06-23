@@ -20,7 +20,7 @@ Generally the your host is unique to your ISP and your username comes from your 
 
 This allows the bot to say that any Nick, with a username of "Bobby" and connecting to IRC from any host that ends in ".cust.charter.net" is a user in question.  This way
 
-   Clive!Bobby@5-6-22-5.dynamic.cust.charter.net
+    Clive!Bobby@5-6-22-5.dynamic.cust.charter.net
 
 Fits the bill, but someone from another ISP or another user name would not.
 
