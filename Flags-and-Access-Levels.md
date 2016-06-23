@@ -9,6 +9,6 @@ Flags and access levels can be per-channel or global for a network.  If a flag i
 User levels run between 0 (no access) and 255 (full access).  Levels are used to automatically give a set of functionality to a user without having to set individual flags.
 
 * Level 255
-  * All Flags
+  * admin
 * Level 200
   * usermanager
