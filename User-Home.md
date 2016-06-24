@@ -36,6 +36,10 @@ _flags_ : Optional, in the format of _approved:denied_, _approved_, or _:denied_
 Deletes a user from the global database by user name.
 
 _user_ : Username of the person to be deleted.
+
+    ident password
+
+_password_ : The users password.
    
     listusers [#Channel]
 
