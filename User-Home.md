@@ -39,6 +39,8 @@ _user_ : Username of the person to be deleted.
 
     ident password
 
+Identifies a user to the bot.
+
 _password_ : The users password.
    
     listusers [#Channel]
